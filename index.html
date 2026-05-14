@@ -1,0 +1,413 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Доктор Овсянникова Анастасия Юрьевна | Врач-Косметолог Москва | м. Новокузнецкая</title>
+    <script src="https://cdn.jsdelivr.net/npm/@tailwindcss/browser@4"></script>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <style>
+        html { scroll-behavior: smooth; }
+        .gallery-image {
+            cursor: pointer;
+            transition: transform 0.3s ease-in-out;
+        }
+        .gallery-image:hover {
+            transform: scale(1.02);
+        }
+        /* Стили для плавного и красивого раскрытия прайса */
+        details summary::-webkit-details-marker { display: none; }
+        details summary { list-style: none; }
+        details[open] summary i.fa-chevron-down {
+            transform: rotate(180deg);
+        }
+    </style>
+</head>
+<body class="bg-[#F9F8F6] text-stone-800 font-sans">
+
+    <nav class="sticky top-0 bg-[#F9F8F6]/80 backdrop-blur-md z-40 border-b border-stone-200/50">
+        <div class="max-w-7xl mx-auto px-4 py-4 flex justify-between items-center">
+            <a href="#" class="flex flex-col">
+                <span class="text-xl font-light tracking-widest text-stone-900 uppercase">Dr. Ovsyannikova</span>
+                <span class="text-[10px] text-stone-500 uppercase tracking-widest mt-0.5">Косметология & Эстетика</span>
+            </a>
+            <div class="hidden md:flex space-x-8 text-xs uppercase tracking-wider font-medium text-stone-600">
+                <a href="#about" class="hover:text-stone-900 transition">Обо мне</a>
+                <a href="#portfolio" class="hover:text-stone-900 transition">Портфолио</a>
+                <a href="#prices" class="hover:text-stone-900 transition">Услуги и Прайс</a>
+                <a href="#contacts" class="hover:text-stone-900 transition">Контакты</a>
+            </div>
+            <a href="#contacts" class="bg-stone-900 text-white px-5 py-2.5 rounded-full text-[11px] uppercase tracking-widest hover:bg-stone-800 transition shadow-sm">Записаться</a>
+        </div>
+    </nav>
+
+    <section class="max-w-7xl mx-auto px-4 py-12 md:py-20 flex flex-col md:flex-row items-center gap-12 md:gap-20">
+        <div class="flex-1 space-y-6 text-center md:text-left order-2 md:order-1">
+            <div class="inline-flex items-center gap-2 border border-stone-200 bg-white px-4 py-1.5 rounded-full shadow-sm">
+                <i class="fas fa-user-md text-stone-400 text-xs"></i>
+                <span class="text-[11px] uppercase tracking-widest text-stone-600 font-medium">Москва • Опыт более 3-х лет</span>
+            </div>
+            <h1 class="text-4xl md:text-6xl font-light text-stone-900 leading-[1.15]">
+                Анастасия <br class="hidden md:block">
+                <span class="font-normal">Овсянникова</span>
+            </h1>
+            <p class="text-stone-500 uppercase tracking-widest text-xs md:text-sm -mt-2 font-medium">Врач-косметолог, дерматовенеролог</p>
+            <p class="text-stone-600 max-w-lg mx-auto md:mx-0 leading-relaxed pt-2">
+                Создание гармоничных пропорций, работа с качеством кожи и деликатное подчеркивание вашей естественной красоты. Только сертифицированные препараты и доказательная медицина.
+            </p>
+            
+            <div class="flex flex-wrap gap-3 justify-center md:justify-start pt-4">
+                <a href="#prices" class="flex items-center justify-center gap-2 bg-white text-stone-900 border border-stone-300/80 px-6 py-3 rounded-xl text-xs uppercase tracking-wider font-semibold shadow-sm hover:bg-stone-50 transition">
+                    <i class="fas fa-list-ul text-stone-500 text-xs"></i> Прайс-лист
+                </a>
+                <a href="https://t.me/dr_ovsyasha" target="_blank" class="flex items-center justify-center gap-2 bg-[#229ED9] text-white px-6 py-3 rounded-xl text-xs uppercase tracking-wider font-semibold shadow hover:opacity-95 transition">
+                    <i class="fab fa-telegram-plane text-sm"></i> Telegram
+                </a>
+                <a href="https://www.instagram.com/dr.n_ovsyannikova/" target="_blank" class="flex items-center justify-center gap-2 bg-gradient-to-r from-[#833AB4] via-[#FD1D1D] to-[#FCB045] text-white px-6 py-3 rounded-xl text-xs uppercase tracking-wider font-semibold shadow hover:opacity-95 transition">
+                    <i class="fab fa-instagram text-sm"></i> Instagram
+                </a>
+                <a href="https://vk.com/dr.ovsyasha" target="_blank" class="flex items-center justify-center gap-2 bg-[#0077FF] text-white px-6 py-3 rounded-xl text-xs uppercase tracking-wider font-semibold shadow hover:opacity-95 transition">
+                    <i class="fab fa-vk text-sm"></i> ВКонтакте
+                </a>
+            </div>
+        </div>
+        
+        <div class="flex-1 w-full max-w-sm md:max-w-none flex justify-center order-1 md:order-2">
+            <div class="relative w-72 h-[400px] md:w-[420px] md:h-[550px] bg-stone-200 rounded-[2rem] overflow-hidden shadow-xl border-[6px] border-white">
+                <img src="doctor_white.jpg" alt="Анастасия Юрьевна Овсянникова" class="w-full h-full object-cover object-top scale-105">
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="bg-white py-20 border-t border-stone-200/60">
+        <div class="max-w-5xl mx-auto px-4 flex flex-col md:flex-row items-center gap-12">
+            <div class="w-full max-w-[320px] md:max-w-none md:w-2/5">
+                <div class="rounded-2xl overflow-hidden shadow-lg border-4 border-[#F9F8F6]">
+                    <img src="doctor_black.jpg" alt="Анастасия Овсянникова в черном пиджаке" class="w-full h-auto object-cover">
+                </div>
+            </div>
+            <div class="flex-1 space-y-6">
+                <span class="text-[11px] uppercase tracking-widest text-stone-400 font-semibold">Философия приема</span>
+                <h2 class="text-3xl font-light text-stone-900">Индивидуальный подход к каждому лицу</h2>
+                <div class="space-y-4 text-stone-600 leading-relaxed text-sm md:text-base">
+                    <p>Каждое лицо уникально. Моя главная задача как доктора — не переделать вас до неузнаваемости, а деликатно скорректировать изменения, подчеркнуть достоинства и вернуть коже сияние, тонус и молодость.</p>
+                    <p>Я непрерывно повышаю квалификацию, посещаю медицинские конгрессы и регулярно прохожу обучение самым продвинутым методикам инъекционной эстетики.</p>
+                </div>
+                
+                <div class="pt-2">
+                    <h4 class="text-xs uppercase tracking-widest text-stone-400 font-bold mb-3">Основные направления:</h4>
+                    <div class="flex flex-wrap gap-2">
+                        <span class="bg-stone-100 text-stone-700 text-xs px-3 py-1.5 rounded-lg border border-stone-200/60">Контурная пластика губ</span>
+                        <span class="bg-stone-100 text-stone-700 text-xs px-3 py-1.5 rounded-lg border border-stone-200/60">Ботулинотерапия</span>
+                        <span class="bg-stone-100 text-stone-700 text-xs px-3 py-1.5 rounded-lg border border-stone-200/60">Биоревитализация</span>
+                        <span class="bg-stone-100 text-stone-700 text-xs px-3 py-1.5 rounded-lg border border-stone-200/60">Мезотерапия</span>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="portfolio" class="bg-[#F9F8F6] py-20 border-t border-stone-200/50">
+        <div class="max-w-7xl mx-auto px-4">
+            <div class="text-center mb-16 max-w-2xl mx-auto">
+                <span class="text-[11px] uppercase tracking-widest text-stone-500 font-semibold">Результаты процедур</span>
+                <h2 class="text-3xl md:text-4xl font-light text-stone-900 mt-2 mb-4">Контурная пластика губ</h2>
+                <p class="text-stone-600 text-sm">Реальные кейсы Анастасии Юрьевны. Нажмите на фотографию, чтобы рассмотреть работу детальнее.</p>
+            </div>
+
+            <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-8">
+                <div class="overflow-hidden rounded-2xl shadow-sm border border-stone-200/60 bg-white p-3">
+                    <img src="lips_1.jpg" alt="Контурная пластика губ" class="gallery-image w-full h-auto aspect-square object-cover rounded-xl" onclick="openModal(this.src)">
+                    <div class="p-2 pt-3"><h4 class="font-medium text-stone-900 text-sm">Коррекция формы и объема губ</h4></div>
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-sm border border-stone-200/60 bg-white p-3">
+                    <img src="lips_2.jpg" alt="Контурная пластика губ" class="gallery-image w-full h-auto aspect-square object-cover rounded-xl" onclick="openModal(this.src)">
+                    <div class="p-2 pt-3"><h4 class="font-medium text-stone-900 text-sm">Создание мягкого, естественного объема</h4></div>
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-sm border border-stone-200/60 bg-white p-3">
+                    <img src="lips_3.jpg" alt="Контурная пластика губ" class="gallery-image w-full h-auto aspect-square object-cover rounded-xl" onclick="openModal(this.src)">
+                    <div class="p-2 pt-3"><h4 class="font-medium text-stone-900 text-sm">Глубокое увлажнение и четкий контур</h4></div>
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-sm border border-stone-200/60 bg-white p-3">
+                    <img src="lips_4.jpg" alt="Контурная пластика губ" class="gallery-image w-full h-auto aspect-square object-cover rounded-xl" onclick="openModal(this.src)">
+                    <div class="p-2 pt-3"><h4 class="font-medium text-stone-900 text-sm">Моделирование формы («Плоский бант»)</h4 ></div>
+                </div>
+                <div class="overflow-hidden rounded-2xl shadow-sm border border-stone-200/60 bg-white p-3">
+                    <img src="lips_5.jpg" alt="Контурная пластика губ" class="gallery-image w-full h-auto aspect-square object-cover rounded-xl" onclick="openModal(this.src)">
+                    <div class="p-2 pt-3"><h4 class="font-medium text-stone-900 text-sm">Гармонизация пропорций губ</h4></div>
+                </div>
+                <div class="border-2 border-dashed border-stone-300 rounded-2xl flex items-center justify-center text-center p-8 text-stone-400 min-h-[250px]">
+                    <p class="text-xs uppercase tracking-wider">Новые кейсы<br>будут добавлены скоро</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="prices" class="bg-white py-20 border-t border-stone-200/60">
+        <div class="max-w-3xl mx-auto px-4">
+            <div class="text-center mb-12">
+                <span class="text-[11px] uppercase tracking-widest text-stone-500 font-semibold">Услуги</span>
+                <h2 class="text-3xl font-light text-stone-900 mt-2">Стоимость процедур</h2>
+                <p class="text-stone-400 text-xs mt-2">Нажмите на интересующий раздел, чтобы открыть цены</p>
+            </div>
+            
+            <div class="space-y-4">
+                
+                <details class="group bg-[#FBFBFA] rounded-2xl border border-stone-200/60 transition shadow-sm overflow-hidden">
+                    <summary class="flex justify-between items-center p-5 font-medium text-stone-900 cursor-pointer hover:bg-stone-100/50 transition select-none">
+                        <span class="flex items-center gap-3 text-sm md:text-base uppercase tracking-wider font-semibold text-stone-800">
+                            <i class="fas fa-syringe text-amber-700 text-sm"></i> Контурная пластика губ
+                        </span>
+                        <i class="fas fa-chevron-down text-xs text-stone-400 transition-transform duration-300"></i>
+                    </summary>
+                    <div class="p-6 pt-0 bg-white border-t border-stone-100 space-y-4 text-sm md:text-base">
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">E.P.T.Q.</h4><p class="text-xs text-stone-400 mt-0.5">1.0 мл</p></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">17 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">STYLAGE M</h4><p class="text-xs text-stone-400 mt-0.5">1.0 мл</p></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">21 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">STYLAGE L</h4><p class="text-xs text-stone-400 mt-0.5">1.0 мл</p></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">23 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">BELOTERO BALANCE</h4><p class="text-xs text-stone-400 mt-0.5">1.0 мл</p></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">21 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">BELOTERO LIPS SHAPE / CONTOUR</h4><p class="text-xs text-stone-400 mt-0.5">0.6 мл</p></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">14 000 ₽</span>
+                        </div>
+                        <div class="pt-4"><h5 class="text-xs uppercase tracking-wider text-stone-400 font-bold mb-2">Выведение губ:</h5></div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">Полное выведение</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">7 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">Частичное выведение</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">4 000 ₽</span>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="group bg-[#FBFBFA] rounded-2xl border border-stone-200/60 transition shadow-sm overflow-hidden">
+                    <summary class="flex justify-between items-center p-5 font-medium text-stone-900 cursor-pointer hover:bg-stone-100/50 transition select-none">
+                        <span class="flex items-center gap-3 text-sm md:text-base uppercase tracking-wider font-semibold text-stone-800">
+                            <i class="fas fa-sparkles text-amber-700 text-sm"></i> Ботулинотерапия
+                        </span>
+                        <i class="fas fa-chevron-down text-xs text-stone-400 transition-transform duration-300"></i>
+                    </summary>
+                    <div class="p-6 pt-0 bg-white border-t border-stone-100 space-y-4 text-sm md:text-base">
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">Лоб и межбровье</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">12 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">Межбровье</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">6 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">Глаза</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">6 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">Нос</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">3 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">Круговая мышца рта</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">3 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">Подбородок</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">4 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">Жевательные мышцы</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">12 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">Шея</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">12 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">Гипергидроз</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">22 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">FULL FACE</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">25 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">FULL FACE + Шея</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">30 000 ₽</span>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="group bg-[#FBFBFA] rounded-2xl border border-stone-200/60 transition shadow-sm overflow-hidden">
+                    <summary class="flex justify-between items-center p-5 font-medium text-stone-900 cursor-pointer hover:bg-stone-100/50 transition select-none">
+                        <span class="flex items-center gap-3 text-sm md:text-base uppercase tracking-wider font-semibold text-stone-800">
+                            <i class="fas fa-droplet text-amber-700 text-sm"></i> Биоревитализация и мезотерапия
+                        </span>
+                        <i class="fas fa-chevron-down text-xs text-stone-400 transition-transform duration-300"></i>
+                    </summary>
+                    <div class="p-6 pt-0 bg-white border-t border-stone-100 space-y-4 text-sm md:text-base">
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">REVI STYLE</h4><p class="text-xs text-stone-400 mt-0.5">1 мл / 2 мл</p></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">13 000 ₽ / 16 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">REVI STRONG</h4><p class="text-xs text-stone-400 mt-0.5">1 мл / 2 мл</p></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">14 000 ₽ / 17 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">REVI EYE</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">12 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">NOVACUTAN SBIO / YBIO</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">16 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">PLINEST</h4><p class="text-xs text-stone-400 mt-0.5">2 мл</p></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">18 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">BELLARTI NUCLEO</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">16 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">NCTF-135 HA</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">10 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">MESO-XANTHIN F199</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">15 000 ₽</span>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="group bg-[#FBFBFA] rounded-2xl border border-stone-200/60 transition shadow-sm overflow-hidden">
+                    <summary class="flex justify-between items-center p-5 font-medium text-stone-900 cursor-pointer hover:bg-stone-100/50 transition select-none">
+                        <span class="flex items-center gap-3 text-sm md:text-base uppercase tracking-wider font-semibold text-stone-800">
+                            <i class="fas fa-shield-heart text-amber-700 text-sm"></i> Коллагенотерапия
+                        </span>
+                        <i class="fas fa-chevron-down text-xs text-stone-400 transition-transform duration-300"></i>
+                    </summary>
+                    <div class="p-6 pt-0 bg-white border-t border-stone-100 space-y-4 text-sm md:text-base">
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">COLLOST MICRO</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">17 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">COLLOST 7% / 15%</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">17 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">COLLOST MICRO + NCTF</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">22 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">Сферогель Light</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">9 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">Сферогель Medium</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">10 000 ₽ / 14 000 ₽</span>
+                        </div>
+                    </div>
+                </details>
+
+                <details class="group bg-[#FBFBFA] rounded-2xl border border-stone-200/60 transition shadow-sm overflow-hidden">
+                    <summary class="flex justify-between items-center p-5 font-medium text-stone-900 cursor-pointer hover:bg-stone-100/50 transition select-none">
+                        <span class="flex items-center gap-3 text-sm md:text-base uppercase tracking-wider font-semibold text-stone-800">
+                            <i class="fas fa-scissors text-amber-700 text-sm"></i> Мезотерапия волосистой части головы
+                        </span>
+                        <i class="fas fa-chevron-down text-xs text-stone-400 transition-transform duration-300"></i>
+                    </summary>
+                    <div class="p-6 pt-0 bg-white border-t border-stone-100 space-y-4 text-sm md:text-base">
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">Hair X</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">7 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">Hair X DNA Peptide</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">9 000 ₽</span>
+                        </div>
+                        <div class="flex justify-between items-baseline border-b border-stone-100 pb-2">
+                            <div><h4 class="font-medium text-stone-800">Dr. CYJ Hair Filler</h4></div>
+                            <span class="font-semibold text-stone-900 ml-4 whitespace-nowrap">13 000 ₽</span>
+                        </div>
+                    </div>
+                </details>
+
+            </div>
+            <p class="text-stone-400 text-xs text-center mt-12">* Перед каждой процедурой проводится обязательная очная консультация врача-косметолога для выявления противопоказаний.</p>
+        </div>
+    </section>
+
+    <div id="imageModal" class="fixed inset-0 bg-black/95 z-50 hidden flex items-center justify-center p-4" onclick="closeModal()">
+        <span class="absolute top-6 right-8 text-white text-4xl cursor-pointer hover:text-stone-300">&times;</span>
+        <img id="modalImage" src="" alt="Полное изображение" class="max-w-full max-h-[85vh] rounded-lg shadow-2xl">
+    </div>
+
+    <section id="contacts" class="bg-stone-950 text-stone-300 py-20 border-t border-stone-900">
+        <div class="max-w-7xl mx-auto px-4 grid md:grid-cols-2 gap-16 items-center">
+            <div class="space-y-6">
+                <span class="text-[11px] uppercase tracking-widest text-stone-500 font-semibold">Контакты</span>
+                <h2 class="text-4xl font-light text-white">Запись на прием</h2>
+                <p class="text-stone-400 max-w-sm leading-relaxed text-sm">
+                    Прием ведется по предварительной записи в уютном и оборудованном кабинете в самом центре Москвы. Напишите мне в любой удобный мессенджер, чтобы выбрать время.
+                </p>
+                <div class="flex gap-4 pt-2">
+                    <a href="https://t.me/dr_ovsyasha" target="_blank" class="text-2xl text-stone-400 hover:text-white transition"><i class="fab fa-telegram"></i></a>
+                    <a href="https://www.instagram.com/dr.n_ovsyannikova/" target="_blank" class="text-2xl text-stone-400 hover:text-white transition"><i class="fab fa-instagram"></i></a>
+                    <a href="https://vk.com/dr.ovsyasha" target="_blank" class="text-2xl text-stone-400 hover:text-white transition"><i class="fab fa-vk"></i></a>
+                </div>
+            </div>
+            
+            <div class="bg-white/[0.02] p-8 md:p-10 rounded-3xl border border-white/5 space-y-6 text-center shadow-xl">
+                <span class="text-[10px] uppercase tracking-widest text-stone-500 font-semibold block">Локация</span>
+                <div class="text-lg text-white space-y-2 font-light">
+                    <p class="font-medium text-amber-100 tracking-wide"><i class="fas fa-subway text-sm text-amber-400 mr-1"></i> м. Новокузнецкая</p>
+                    <p class="text-sm text-stone-300">г.预 Москва, Садовническая улица, д. 5</p>
+                    <p class="text-xs text-stone-400 pt-2">Прием только по предварительной записи</p>
+                </div>
+                
+                <a href="https://t.me/dr_ovsyasha" target="_blank" class="inline-flex items-center justify-center gap-2 bg-white text-stone-950 px-8 py-3.5 rounded-full text-xs uppercase tracking-widest font-semibold hover:bg-stone-200 transition shadow-md w-full">
+                    Написать в Telegram <i class="fas fa-chevron-right text-[10px]"></i>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer class="bg-stone-950 text-stone-600 text-center py-8 text-xs border-t border-white/[0.03]">
+        &copy; 2026 Dr. Ovsyannikova. Все права защищены.
+    </footer>
+
+    <script>
+        const modal = document.getElementById('imageModal');
+        const modalImg = document.getElementById('modalImage');
+
+        function openModal(imageSrc) {
+            modal.classList.remove('hidden');
+            modalImg.src = imageSrc;
+            document.body.style.overflow = 'hidden';
+        }
+
+        function closeModal() {
+            modal.classList.add('hidden');
+            document.body.style.overflow = '';
+        }
+
+        document.addEventListener('keydown', function(e) {
+            if (e.key === "Escape") closeModal();
+        });
+    </script>
+
+</body>
+</html>
